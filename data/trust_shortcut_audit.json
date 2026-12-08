@@ -1,0 +1,65 @@
+{
+  "rows": 4295,
+  "malicious_prevalence": 0.13271245634458673,
+  "truth_fields_in_model_feature_table": [],
+  "forbidden_ids_or_split_metadata_in_feature_table": [],
+  "attack_labels_or_parameters_in_model_feature_table": [],
+  "feature_missingness_by_class": {},
+  "categorical_class_rates": {
+    "vehicle_impact_category": {
+      "all-lanes-closed": {
+        "malicious_rate": 0.11083743842364532,
+        "count": 406
+      },
+      "some-lanes-closed": {
+        "malicious_rate": 0.1349961429673438,
+        "count": 3889
+      }
+    },
+    "work_zone_type_category": {
+      "planned-moving-area": {
+        "malicious_rate": 0.5,
+        "count": 2
+      },
+      "static": {
+        "malicious_rate": 0.13254134637782436,
+        "count": 4293
+      }
+    },
+    "event_type_category": {
+      "work-zone": {
+        "malicious_rate": 0.13271245634458673,
+        "count": 4295
+      }
+    },
+    "location_method_category": {
+      "other": {
+        "malicious_rate": 0.13271245634458673,
+        "count": 4295
+      }
+    },
+    "worker_presence_confidence_category": {
+      "medium": {
+        "malicious_rate": 0.13271245634458673,
+        "count": 4295
+      }
+    }
+  },
+  "message_order": {
+    "overall_malicious_fraction": 0.13271245634458673,
+    "first_half_malicious_fraction": 0.13367489520260828,
+    "second_half_malicious_fraction": 0.13175046554934824,
+    "absolute_half_difference": 0.0019244296532600347
+  },
+  "maximum_splits_per_source_group": {
+    "chronological_split": 1,
+    "attack_type_holdout_split": 1,
+    "holdout_location_spoofing_split": 1,
+    "holdout_false_lane_closure_proxy_split": 1,
+    "holdout_incorrect_restriction_proxy_split": 1,
+    "holdout_timestamp_manipulation_split": 1,
+    "holdout_false_work_zone_split": 1
+  },
+  "heldout_false_work_zone_in_train": 0,
+  "interpretation": "Descriptive checks for direct shortcuts only. Categorical attack-field shifts and the synthetic attack mechanism can still make this benchmark easier than real trust detection."
+}

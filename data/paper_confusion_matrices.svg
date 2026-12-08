@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="390" viewBox="0 0 700 390">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="350.0" y="28" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold">Chronological test confusion matrices</text>
+<text x="200" y="65" text-anchor="middle" font-family="Arial" font-size="14">xgboost_message</text>
+<rect x="100" y="90" width="100" height="100" fill="#d9ead3" stroke="white"/>
+<text x="150.0" y="146.0" text-anchor="middle" font-family="Arial" font-size="22">552</text>
+<rect x="200" y="90" width="100" height="100" fill="#f4cccc" stroke="white"/>
+<text x="250.0" y="146.0" text-anchor="middle" font-family="Arial" font-size="22">2</text>
+<rect x="100" y="190" width="100" height="100" fill="#f4cccc" stroke="white"/>
+<text x="150.0" y="246.0" text-anchor="middle" font-family="Arial" font-size="22">53</text>
+<rect x="200" y="190" width="100" height="100" fill="#d9ead3" stroke="white"/>
+<text x="250.0" y="246.0" text-anchor="middle" font-family="Arial" font-size="22">34</text>
+<text x="200" y="315" text-anchor="middle" font-family="Arial" font-size="12">Predicted: benign                 malicious</text>
+<text x="530" y="65" text-anchor="middle" font-family="Arial" font-size="14">xgboost_graph</text>
+<rect x="430" y="90" width="100" height="100" fill="#d9ead3" stroke="white"/>
+<text x="480.0" y="146.0" text-anchor="middle" font-family="Arial" font-size="22">551</text>
+<rect x="530" y="90" width="100" height="100" fill="#f4cccc" stroke="white"/>
+<text x="580.0" y="146.0" text-anchor="middle" font-family="Arial" font-size="22">3</text>
+<rect x="430" y="190" width="100" height="100" fill="#f4cccc" stroke="white"/>
+<text x="480.0" y="246.0" text-anchor="middle" font-family="Arial" font-size="22">52</text>
+<rect x="530" y="190" width="100" height="100" fill="#d9ead3" stroke="white"/>
+<text x="580.0" y="246.0" text-anchor="middle" font-family="Arial" font-size="22">35</text>
+<text x="530" y="315" text-anchor="middle" font-family="Arial" font-size="12">Predicted: benign                 malicious</text>
+<text x="350" y="360" text-anchor="middle" font-family="Arial" font-size="12">Rows: actual benign (top), malicious (bottom); columns: predicted class</text>
+</svg>

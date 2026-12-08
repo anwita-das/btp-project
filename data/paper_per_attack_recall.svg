@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="28" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold">Per-attack recall: chronological test</text>
+<path d="M 90 60 V 360 H 850" fill="none" stroke="#222"/>
+<text x="80" y="364.0" text-anchor="end" font-family="Arial" font-size="11">0.0</text>
+<text x="80" y="304.0" text-anchor="end" font-family="Arial" font-size="11">0.2</text>
+<text x="80" y="244.0" text-anchor="end" font-family="Arial" font-size="11">0.4</text>
+<text x="80" y="184.0" text-anchor="end" font-family="Arial" font-size="11">0.6</text>
+<text x="80" y="124.0" text-anchor="end" font-family="Arial" font-size="11">0.8</text>
+<text x="80" y="64.0" text-anchor="end" font-family="Arial" font-size="11">1.0</text>
+<rect x="115.0" y="360.0" width="32" height="0.0" fill="#0072b2"/>
+<text x="131.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="9">0.00</text>
+<rect x="155.0" y="360.0" width="32" height="0.0" fill="#e69f00"/>
+<text x="171.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="9">0.00</text>
+<text x="166.0" y="380" text-anchor="middle" font-family="Arial" font-size="9">false lane closure</text>
+<rect x="267.0" y="90.76923076923077" width="32" height="269.2307692307692" fill="#0072b2"/>
+<text x="283.0" y="86.76923076923077" text-anchor="middle" font-family="Arial" font-size="9">0.90</text>
+<rect x="307.0" y="98.46153846153845" width="32" height="261.53846153846155" fill="#e69f00"/>
+<text x="323.0" y="94.46153846153845" text-anchor="middle" font-family="Arial" font-size="9">0.87</text>
+<text x="318.0" y="380" text-anchor="middle" font-family="Arial" font-size="9">false work zone</text>
+<rect x="419.0" y="360.0" width="32" height="0.0" fill="#0072b2"/>
+<text x="435.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="9">0.00</text>
+<rect x="459.0" y="360.0" width="32" height="0.0" fill="#e69f00"/>
+<text x="475.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="9">0.00</text>
+<text x="470.0" y="380" text-anchor="middle" font-family="Arial" font-size="9">incorrect restriction</text>
+<rect x="571.0" y="360.0" width="32" height="0.0" fill="#0072b2"/>
+<text x="587.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="9">0.00</text>
+<rect x="611.0" y="360.0" width="32" height="0.0" fill="#e69f00"/>
+<text x="627.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="9">0.00</text>
+<text x="622.0" y="380" text-anchor="middle" font-family="Arial" font-size="9">location spoofing</text>
+<rect x="723.0" y="60.0" width="32" height="300.0" fill="#0072b2"/>
+<text x="739.0" y="56.0" text-anchor="middle" font-family="Arial" font-size="9">1.00</text>
+<rect x="763.0" y="60.0" width="32" height="300.0" fill="#e69f00"/>
+<text x="779.0" y="56.0" text-anchor="middle" font-family="Arial" font-size="9">1.00</text>
+<text x="774.0" y="380" text-anchor="middle" font-family="Arial" font-size="9">timestamp manipulation</text>
+<rect x="300" y="415" width="12" height="12" fill="#0072b2"/><text x="318" y="425" font-family="Arial" font-size="11">message-only</text><rect x="430" y="415" width="12" height="12" fill="#e69f00"/><text x="448" y="425" font-family="Arial" font-size="11">graph-augmented</text>
+</svg>

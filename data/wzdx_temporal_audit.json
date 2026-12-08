@@ -1,0 +1,30 @@
+{
+  "as_of_utc": "2026-12-03T00:00:00+00:00",
+  "input_file": "data/wzdx_analysis.csv",
+  "event_count": 4181,
+  "snapshot_count": 1128,
+  "snapshot_first_date": "2024-11-19",
+  "snapshot_last_date": "2027-12-21",
+  "snapshot_end_date_is_future": true,
+  "start_time_min_utc": "2024-11-19T06:00:00+00:00",
+  "start_time_max_utc": "2027-09-02T05:00:00+00:00",
+  "end_time_min_utc": "2026-09-30T04:59:00+00:00",
+  "end_time_max_utc": "2027-12-21T06:00:00+00:00",
+  "events_with_end_after_as_of": 1210,
+  "events_with_end_over_365_days_after_as_of": 2,
+  "events_with_start_after_as_of": 153,
+  "event_duration_days_median": 61.041666666666664,
+  "event_duration_days_p95": 186.04166666666666,
+  "events_over_365_days_duration": 28,
+  "invalid_event_intervals": 0,
+  "receive_time_method": "Uniform deterministic sample within [start_time, end_time), numpy default_rng seed 20261203; synthetic, not observed",
+  "unavailable_source_fields": [
+    "update_time",
+    "lane_count",
+    "closed_lanes",
+    "speed_limit"
+  ],
+  "message_output_file": "data/wzdx_message_baseline.csv",
+  "message_rows": 4181,
+  "message_columns": 50
+}

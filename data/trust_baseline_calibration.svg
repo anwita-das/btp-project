@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500" y="24" text-anchor="middle" font-size="18">Trust score reliability (mean 10-bin calibration)</text>
+<text x="245.0" y="55" text-anchor="middle" font-size="15">chronological</text>
+<path d="M 75 355 V 80 H 455" fill="none" stroke="#222"/>
+<path d="M 75 330 L 435 100" stroke="#aaa" stroke-dasharray="5,4"/>
+<text x="245.0" y="375" text-anchor="middle" font-size="11">Mean predicted malicious probability</text>
+<circle cx="75.0" cy="308.9" r="3" fill="#666666"/>
+<circle cx="363.0" cy="278.1" r="3" fill="#666666"/>
+<circle cx="435.0" cy="85.0" r="3" fill="#666666"/>
+<polyline points="75.0,308.9 363.0,278.1 435.0,85.0" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="93.5" cy="311.7" r="3" fill="#ff7f00"/>
+<circle cx="122.6" cy="298.5" r="3" fill="#ff7f00"/>
+<circle cx="161.4" cy="315.0" r="3" fill="#ff7f00"/>
+<circle cx="193.3" cy="299.4" r="3" fill="#ff7f00"/>
+<circle cx="237.0" cy="268.8" r="3" fill="#ff7f00"/>
+<circle cx="290.1" cy="85.0" r="3" fill="#ff7f00"/>
+<circle cx="318.8" cy="183.0" r="3" fill="#ff7f00"/>
+<circle cx="350.3" cy="134.0" r="3" fill="#ff7f00"/>
+<circle cx="380.6" cy="122.7" r="3" fill="#ff7f00"/>
+<circle cx="419.4" cy="93.6" r="3" fill="#ff7f00"/>
+<polyline points="93.5,311.7 122.6,298.5 161.4,315.0 193.3,299.4 237.0,268.8 290.1,85.0 318.8,183.0 350.3,134.0 380.6,122.7 419.4,93.6" fill="none" stroke="#ff7f00" stroke-width="2"/>
+<circle cx="100.0" cy="305.4" r="3" fill="#4daf4a"/>
+<circle cx="125.0" cy="289.5" r="3" fill="#4daf4a"/>
+<circle cx="153.1" cy="286.0" r="3" fill="#4daf4a"/>
+<circle cx="190.9" cy="330.0" r="3" fill="#4daf4a"/>
+<circle cx="245.4" cy="330.0" r="3" fill="#4daf4a"/>
+<circle cx="267.1" cy="299.4" r="3" fill="#4daf4a"/>
+<circle cx="298.5" cy="248.3" r="3" fill="#4daf4a"/>
+<polyline points="100.0,305.4 125.0,289.5 153.1,286.0 190.9,330.0 245.4,330.0 267.1,299.4 298.5,248.3" fill="none" stroke="#4daf4a" stroke-width="2"/>
+<circle cx="99.9" cy="308.5" r="3" fill="#377eb8"/>
+<circle cx="119.7" cy="310.9" r="3" fill="#377eb8"/>
+<circle cx="162.8" cy="330.0" r="3" fill="#377eb8"/>
+<circle cx="200.7" cy="281.0" r="3" fill="#377eb8"/>
+<circle cx="240.6" cy="155.0" r="3" fill="#377eb8"/>
+<circle cx="310.5" cy="85.0" r="3" fill="#377eb8"/>
+<circle cx="353.4" cy="166.7" r="3" fill="#377eb8"/>
+<circle cx="376.1" cy="85.0" r="3" fill="#377eb8"/>
+<circle cx="420.7" cy="92.9" r="3" fill="#377eb8"/>
+<polyline points="99.9,308.5 119.7,310.9 162.8,330.0 200.7,281.0 240.6,155.0 310.5,85.0 353.4,166.7 376.1,85.0 420.7,92.9" fill="none" stroke="#377eb8" stroke-width="2"/>
+<circle cx="104.9" cy="301.9" r="3" fill="#e41a1c"/>
+<circle cx="122.0" cy="300.6" r="3" fill="#e41a1c"/>
+<circle cx="152.7" cy="298.6" r="3" fill="#e41a1c"/>
+<circle cx="381.3" cy="130.9" r="3" fill="#e41a1c"/>
+<polyline points="104.9,301.9 122.0,300.6 152.7,298.6 381.3,130.9" fill="none" stroke="#e41a1c" stroke-width="2"/>
+<circle cx="102.3" cy="306.3" r="3" fill="#984ea3"/>
+<circle cx="122.2" cy="305.6" r="3" fill="#984ea3"/>
+<circle cx="161.4" cy="305.5" r="3" fill="#984ea3"/>
+<circle cx="202.7" cy="330.0" r="3" fill="#984ea3"/>
+<circle cx="234.5" cy="201.1" r="3" fill="#984ea3"/>
+<circle cx="267.5" cy="155.0" r="3" fill="#984ea3"/>
+<circle cx="422.2" cy="85.0" r="3" fill="#984ea3"/>
+<polyline points="102.3,306.3 122.2,305.6 161.4,305.5 202.7,330.0 234.5,201.1 267.5,155.0 422.2,85.0" fill="none" stroke="#984ea3" stroke-width="2"/>
+<text x="730.0" y="55" text-anchor="middle" font-size="15">holdout_false_work_zone</text>
+<path d="M 560 355 V 80 H 940" fill="none" stroke="#222"/>
+<path d="M 560 330 L 920 100" stroke="#aaa" stroke-dasharray="5,4"/>
+<text x="730.0" y="375" text-anchor="middle" font-size="11">Mean predicted malicious probability</text>
+<circle cx="560.0" cy="299.6" r="3" fill="#666666"/>
+<circle cx="920.0" cy="249.9" r="3" fill="#666666"/>
+<polyline points="560.0,299.6 920.0,249.9" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="578.7" cy="305.3" r="3" fill="#ff7f00"/>
+<circle cx="608.3" cy="250.0" r="3" fill="#ff7f00"/>
+<circle cx="647.5" cy="270.4" r="3" fill="#ff7f00"/>
+<circle cx="682.5" cy="248.3" r="3" fill="#ff7f00"/>
+<circle cx="720.9" cy="254.6" r="3" fill="#ff7f00"/>
+<circle cx="751.3" cy="330.0" r="3" fill="#ff7f00"/>
+<polyline points="578.7,305.3 608.3,250.0 647.5,270.4 682.5,248.3 720.9,254.6 751.3,330.0" fill="none" stroke="#ff7f00" stroke-width="2"/>
+<circle cx="583.6" cy="307.7" r="3" fill="#4daf4a"/>
+<circle cx="609.8" cy="271.8" r="3" fill="#4daf4a"/>
+<circle cx="645.8" cy="285.0" r="3" fill="#4daf4a"/>
+<circle cx="679.2" cy="273.5" r="3" fill="#4daf4a"/>
+<circle cx="707.3" cy="330.0" r="3" fill="#4daf4a"/>
+<circle cx="761.3" cy="330.0" r="3" fill="#4daf4a"/>
+<polyline points="583.6,307.7 609.8,271.8 645.8,285.0 679.2,273.5 707.3,330.0 761.3,330.0" fill="none" stroke="#4daf4a" stroke-width="2"/>
+<circle cx="584.1" cy="306.4" r="3" fill="#377eb8"/>
+<circle cx="606.3" cy="256.3" r="3" fill="#377eb8"/>
+<circle cx="644.4" cy="285.5" r="3" fill="#377eb8"/>
+<polyline points="584.1,306.4 606.3,256.3 644.4,285.5" fill="none" stroke="#377eb8" stroke-width="2"/>
+<circle cx="588.3" cy="329.6" r="3" fill="#e41a1c"/>
+<circle cx="606.6" cy="275.6" r="3" fill="#e41a1c"/>
+<circle cx="641.9" cy="330.0" r="3" fill="#e41a1c"/>
+<polyline points="588.3,329.6 606.6,275.6 641.9,330.0" fill="none" stroke="#e41a1c" stroke-width="2"/>
+<circle cx="584.2" cy="290.4" r="3" fill="#984ea3"/>
+<circle cx="605.0" cy="301.7" r="3" fill="#984ea3"/>
+<circle cx="637.6" cy="330.0" r="3" fill="#984ea3"/>
+<polyline points="584.2,290.4 605.0,301.7 637.6,330.0" fill="none" stroke="#984ea3" stroke-width="2"/>
+<circle cx="25" cy="726" r="4" fill="#666666"/><text x="35" y="730" font-size="11">rule</text>
+<circle cx="345" cy="726" r="4" fill="#e41a1c"/><text x="355" y="730" font-size="11">xgboost_payload_only</text>
+<circle cx="665" cy="726" r="4" fill="#984ea3"/><text x="675" y="730" font-size="11">xgboost_temporal_only</text>
+<circle cx="25" cy="742" r="4" fill="#377eb8"/><text x="35" y="746" font-size="11">xgboost_message</text>
+<circle cx="345" cy="742" r="4" fill="#4daf4a"/><text x="355" y="746" font-size="11">xgboost_graph_only</text>
+<circle cx="665" cy="742" r="4" fill="#ff7f00"/><text x="675" y="746" font-size="11">xgboost_graph</text>
+</svg>
